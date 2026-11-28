@@ -10,8 +10,8 @@ class MyceliumCli < Formula
   #     ``v*`` tag push (canonical publication path).
   # Do not commit a real url/sha256 here; the workflow rewrites them
   # against the tag being released.
-  url "https://github.com/angleto/mycelium/archive/refs/tags/2.4.31.tar.gz"
-  sha256 "7dcb0a25c58d5a7a2c8dcc4ba42a82b58deffe1f887c2209398462b8b2733942"
+  url "https://github.com/angleto/mycelium/archive/refs/tags/2.5.0.tar.gz"
+  sha256 "505730efecf2b89dbb98efd7f66782c05964188ea94799afc662572fb0482cfb"
   license "AGPL-3.0-or-later"
   head "https://github.com/angleto/mycelium.git", branch: "v2.0"
 
