@@ -10,8 +10,8 @@ class MyceliumCli < Formula
   #     release tag push (canonical publication path).
   # Do not commit a real url/sha256 here; the workflow rewrites them
   # against the tag being released.
-  url "https://github.com/angleto/mycelium/archive/refs/tags/2.5.3.tar.gz"
-  sha256 "30c5ad54f22fa8391663d0867b143d19a3a2c78464607eb27651a330947db274"
+  url "https://github.com/angleto/mycelium/archive/refs/tags/2.5.4.tar.gz"
+  sha256 "f5c373c2460530fe19c18ca81c15be467fc0a930076697a6d2970a1375ab8bf8"
   license "AGPL-3.0-or-later"
   # No branch: --HEAD builds the repository's default branch, so this line
   # does not go stale when a new release line is cut. It named v2.0 until 2.5.
