@@ -16,8 +16,8 @@ class MyceliumCli < Formula
   # monorepo's visibility. bin/render-formula says why not the monorepo's
   # GitHub archive. There is no ``head``: a HEAD build would have to clone the
   # monorepo, which is exactly the dependency this source removes.
-  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.6.10/mycelium_cli-2.6.10.tar.gz"
-  sha256 "f298d1d4f91408c2074392a5dacf7053a99d906a7c802a5bba723d4d81d06372"
+  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.6.11/mycelium_cli-2.6.11.tar.gz"
+  sha256 "f124d0a702e215b87f1f4e248e2f9b2eb5f40f8b5ea0a0a0dc5fb85f6a0101df"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.12"
