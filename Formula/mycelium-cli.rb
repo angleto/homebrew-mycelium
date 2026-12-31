@@ -3,9 +3,11 @@ class MyceliumCli < Formula
 
   desc "Keyboard-first CLI for Mycelium (tasks, notes, time, calendar)"
   homepage "https://github.com/angleto/homebrew-mycelium"
-  # NOTE: this file is a template. The url + sha256 below carry tag
-  # and digest placeholders, resolved at release time by either:
-  #   - ``bin/render-formula <tag> <sdist>`` (local smoke test), or
+  # NOTE: this file is a template. The url + sha256 below, and those of the
+  # first resource, carry tag and digest placeholders, resolved at release
+  # time by either:
+  #   - ``bin/render-formula <tag> <cli sdist> <adapters sdist>`` (local smoke
+  #     test), or
   #   - the ``mirror-homebrew-mycelium`` GitHub Actions workflow on every
   #     release tag push (canonical publication path).
   # Do not commit a real url/sha256 here; the workflow rewrites them
@@ -16,8 +18,8 @@ class MyceliumCli < Formula
   # monorepo's visibility. bin/render-formula says why not the monorepo's
   # GitHub archive. There is no ``head``: a HEAD build would have to clone the
   # monorepo, which is exactly the dependency this source removes.
-  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.7.0/mycelium_cli-2.7.0.tar.gz"
-  sha256 "f3f803f7619760e3823ab6856f95071e2fcf50e5d010d7b3edb2d8030443ba11"
+  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.0/mycelium_cli-2.8.0.tar.gz"
+  sha256 "6eda9141d6dea0ea2a3ab0c7729b1cb94d61ebe006b3fbce578d548fde277706"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.12"
@@ -30,6 +32,15 @@ class MyceliumCli < Formula
   # cannot declare ``=> :optional`` for runtime since 2020; if the user
   # wants voice recording they ``brew install sox`` themselves. The CLI
   # prints a helpful hint when sox/ffmpeg is missing.
+
+  # The package the CLI reads the agent harnesses with. It is a member of the
+  # monorepo released with the CLI and is on no index, so its sdist is an asset
+  # of the same release and its digest a placeholder as the CLI's is. poet does
+  # not write this block: keep it when the ones below are regenerated.
+  resource "agent-harness-adapters" do
+    url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.0/agent_harness_adapters-2.8.0.tar.gz"
+    sha256 "2aa5f7a916b6bfeb5fe9e4a5bb9388eeed985294166791329990fe68a64adbca"
+  end
 
   # Python resources. Regenerate when bumping deps:
   #   uv venv /tmp/poet-env --python 3.12
