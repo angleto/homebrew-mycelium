@@ -18,8 +18,8 @@ class MyceliumCli < Formula
   # monorepo's visibility. bin/render-formula says why not the monorepo's
   # GitHub archive. There is no ``head``: a HEAD build would have to clone the
   # monorepo, which is exactly the dependency this source removes.
-  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.0/mycelium_cli-2.8.0.tar.gz"
-  sha256 "6eda9141d6dea0ea2a3ab0c7729b1cb94d61ebe006b3fbce578d548fde277706"
+  url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.1/mycelium_cli-2.8.1.tar.gz"
+  sha256 "99927ad73887794d1314da65ea7464952be79cf57083f01e214b24959dd8c378"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.12"
@@ -38,8 +38,8 @@ class MyceliumCli < Formula
   # of the same release and its digest a placeholder as the CLI's is. poet does
   # not write this block: keep it when the ones below are regenerated.
   resource "agent-harness-adapters" do
-    url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.0/agent_harness_adapters-2.8.0.tar.gz"
-    sha256 "2aa5f7a916b6bfeb5fe9e4a5bb9388eeed985294166791329990fe68a64adbca"
+    url "https://github.com/angleto/homebrew-mycelium/releases/download/2.8.1/agent_harness_adapters-2.8.1.tar.gz"
+    sha256 "208e85ee4c8c8308248ff3d53683d69d8cb6a3dd7dac439538e9a5a6cc6033a7"
   end
 
   # Python resources. Regenerate when bumping deps:
